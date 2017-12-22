@@ -1,14 +1,9 @@
-Sample JSON job definition:
+JSON keys for job definition:
 
-`
-{
-	"id": "id_0001",
-
-	"name": "job_test_01.kjb",
-
-	"path": "/home/uwe/development/git/jobrunner/pdi",
-
-	"scheduled_start_time": "00:38:00",
+id = String. Required. The unique id of the job
+name = String. Required. The name of the job
+path = String. Required. The path/folder where the job is located
+scheduled_start_time = String. Required. The time at which the job is scheduled to run. Format HH:mm:ss.
 
 	"check_interval": 3000,
 

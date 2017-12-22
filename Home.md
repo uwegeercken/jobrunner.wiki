@@ -22,4 +22,17 @@ run_reports = Boolean. Optional. Default "false". Indicator if reports should be
 
 reports = String (Array). Optional. The id's of reports to generate after the ETL job has finished.
 
+### Server variables
+
+server.port = String. Optional. Default "9000". Port on which the server is started/listening
+
+folder.logs = String. Optional. Folder where the logs are stored if the folder does not exist, it is created on server startup
+
+jobs.filename = String. Required. File from which the job definitions are read
+
+script.name = String. Required. Script which is invoked for all processes
+script.folder = String. Required. Folder where the script is located
+
+env.<env variable name> = String. Optional. Add generic environment variables that will be passed to the processes. Specify the environment variables as: env.<key>=<value> pairs
+
 

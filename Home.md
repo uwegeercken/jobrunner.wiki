@@ -33,6 +33,6 @@ jobs.filename = String. Required. File from which the job definitions are read
 script.name = String. Required. Script which is invoked for all processes
 script.folder = String. Required. Folder where the script is located
 
-env.<env variable name> = String. Optional. Add generic environment variables that will be passed to the processes. Specify the environment variables as: env.<key>=<value> pairs
+env.`<`env variable name`>` = String. Optional. Add generic environment variables that will be passed to the processes. Specify the environment variables as: env.`<`key`>`=`<`value`>` pairs
 
 

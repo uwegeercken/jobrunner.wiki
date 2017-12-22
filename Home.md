@@ -17,5 +17,5 @@ Sample JSON job definition:
 	"run_reports": true,
 	"reports": [
 	]
-}`
+}
 

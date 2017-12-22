@@ -1,19 +1,25 @@
-JSON keys for job definition:
+### JSON keys for job definition:
 
 id = String. Required. The unique id of the job
+
 name = String. Required. The name of the job
+
 path = String. Required. The path/folder where the job is located
+
 scheduled_start_time = String. Required. The time at which the job is scheduled to run. Format HH:mm:ss.
 
-	"check_interval": 3000,
+check_interval = Number. Optional. Default "60000". When the job waits for another job to finish, the number of seconds to wait until a check if the other job has finished is made.
 
-	"max_check_intervals": 5,
-	"parameters": {"jobnumber": "1","test": "xx"},
-	"log_level": "Minimal",
-	"run_reports": true,
-	"reports": [
-	]
-}
+max_check_intervals = Number. Optional. Default "10". The number of checks to be done when waiting for a dependent job to finish.
 
-`
+depends_on_job = String (Array). Optional. The id's of jobs that the job depends on to be finished before the job can start.
+
+parameters = String. Optional. Parameter(s) that have to be passed to the ETL job.
+
+log_level = String. Optional. Default "Basic". The log level to run the ETL job.
+
+run_reports = Boolean. Optional. Default "false". Indicator if reports should be generated after the ETL job has finished.
+
+reports = String (Array). Optional. The id's of reports to generate after the ETL job has finished.
+
 

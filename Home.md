@@ -1,6 +1,7 @@
 Sample JSON job definition:
 
-`{
+`
+{
 	"id": "id_0001",
 
 	"name": "job_test_01.kjb",
@@ -18,4 +19,6 @@ Sample JSON job definition:
 	"reports": [
 	]
 }
+
 `
+

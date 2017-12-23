@@ -35,4 +35,15 @@ script.folder = String. Required. Folder where the script is located
 
 env.`<`env variable name`>` = String. Optional. Add generic environment variables that will be passed to the processes. Specify the environment variables as: env.`<`key`>`=`<`value`>` pairs
 
+### Dynamic Date variables
+
+When an ETL job is run and it uses parameters with date values, then you normally do not want to hardcode the date values - date values are typically dynamic. E.g. if you have a parameter [month] that is passed to the job, you need a way of specifying "this month", "next month" or "previous month". So whenever the job runs, it runs for the correct month.
+
+You can specify dynamic date values in the parameters section of the job definition json file. Instead of hardcoding the month like this:
+
+"parameters": {"jobnumber": "2"}
+
+...you can use a dynamic parameter value:
+
+
 

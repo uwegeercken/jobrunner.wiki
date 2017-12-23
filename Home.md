@@ -41,9 +41,31 @@ When an ETL job is run and it uses parameters with date values, then you normall
 
 You can specify dynamic date values in the parameters section of the job definition json file. Instead of hardcoding the month like this:
 
-"parameters": {"jobnumber": "2"}
+"parameters": {"jobnumber": "12"}
 
 ...you can use a dynamic parameter value:
 
 "parameters": {"jobnumber": "${month:-1}"}
+
+The program will calculate in this example the previous month from this and run the ETL job with this value. The second part of the variable (after the colon) defines the offset number from the current date. If you skip the offset number (and the colon) the program will calculate the value for the current date:
+
+"parameters": {"jobnumber": "${month}"}
+
+Possible dynamic values are:
+${year}
+${month}
+${day}
+${hour}
+${minute}
+${week}
+
+Here are some more examples:
+${year:2} = two years in the future
+${day:1} = tomorrow
+${week:-42} = four weeks ago
+
+
+
+
+
 

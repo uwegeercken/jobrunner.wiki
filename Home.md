@@ -52,16 +52,25 @@ The program will calculate in this example the previous month from this and run 
 "parameters": {"jobnumber": "${month}"}
 
 Possible dynamic values are:
+
 ${year}
+
 ${month}
+
 ${day}
+
 ${hour}
+
 ${minute}
+
 ${week}
 
 Here are some more examples:
+
 ${year:2} = two years in the future
+
 ${day:1} = tomorrow
+
 ${week:-42} = four weeks ago
 
 

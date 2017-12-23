@@ -45,5 +45,5 @@ You can specify dynamic date values in the parameters section of the job definit
 
 ...you can use a dynamic parameter value:
 
-
+"parameters": {"jobnumber": "${month:-1}"}
 

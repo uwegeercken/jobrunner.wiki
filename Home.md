@@ -71,7 +71,7 @@ ${year:2} = two years in the future
 
 ${day:1} = tomorrow
 
-${week:-42} = four weeks ago
+${week:-42} = fourtytwo weeks ago
 
 
 
